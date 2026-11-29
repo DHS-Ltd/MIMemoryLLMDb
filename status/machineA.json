@@ -1,6 +1,6 @@
 {
     "machine":  "machineA",
-    "last_run":  "2026-11-28T23:01:28+06:00",
+    "last_run":  "2026-11-29T23:01:38+06:00",
     "pushed":  [
                    "image-converter",
                    "mimp",
@@ -40,26 +40,26 @@
     "backup":  {
                    "mirror-D":  {
                                     "job":  "mirror-D",
-                                    "last_run":  "2026-11-28T22:40:58+06:00",
+                                    "last_run":  "2026-11-29T22:40:40+06:00",
                                     "ok":  false,
-                                    "last_ok":  "2026-11-28T19:41:03+06:00",
+                                    "last_ok":  "2026-11-29T18:40:03+06:00",
                                     "detail":  "robocopy exit E:=1, user folder=11",
                                     "log":  "C:\\Users\\maidu\\.mimp-backup\\mirror-D.log"
                                 },
                    "mirror-G":  {
                                     "job":  "mirror-G",
-                                    "last_run":  "2026-11-28T00:32:19+06:00",
-                                    "ok":  true,
+                                    "last_run":  "2026-11-29T00:31:17+06:00",
+                                    "ok":  false,
                                     "last_ok":  "2026-11-28T00:32:19+06:00",
-                                    "detail":  "robocopy exit E:=3, user folder=3",
+                                    "detail":  "robocopy exit E:=3, user folder=11",
                                     "log":  "C:\\Users\\maidu\\.mimp-backup\\mirror-G.log"
                                 },
                    "image":  {
                                  "job":  "image",
-                                 "last_run":  "2026-11-22T03:58:57+06:00",
+                                 "last_run":  "2026-11-29T04:22:27+06:00",
                                  "ok":  true,
-                                 "last_ok":  "2026-11-22T03:58:57+06:00",
-                                 "detail":  "wbadmin exit 0: C:\\WINDOWS\\Logs\\WindowsBackup\\Backup-21-11-2026_20-00-52.log",
+                                 "last_ok":  "2026-11-29T04:22:27+06:00",
+                                 "detail":  "wbadmin exit 0: C:\\WINDOWS\\Logs\\WindowsBackup\\Backup-28-11-2026_20-00-20.log",
                                  "log":  "C:\\ProgramData\\mimp-backup\\image.log"
                              }
                }
