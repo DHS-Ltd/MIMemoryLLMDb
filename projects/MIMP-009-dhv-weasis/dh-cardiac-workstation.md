@@ -45,3 +45,7 @@ item 2 (cine controls); logo owed by the user.** Repo now has `PROGRESS.md`.
 **How to apply:** for cath lab features, plan against the DH Cardiac Workstation, not DHV. Start the next session
 from that README, not from this memory. Still open: the build-time split mechanism, the licence format, and
 whether JPEG-LS-first ships as the default.
+
+- FLAG (user, 2026-11-29): remove 3D Viewer / MIP / Oblique MPR buttons from DHC in the logo/branding pass; recorded in DHV docs/CardiacWorkstation/README.md.
+
+**Update 2026-11-30:** DHC v1.0.0 (rebrand-only) BUILT, committed (DHV `9f405ed46`) and INSTALLED at Nexus beside DHV. One build, product picked at packaging (`-Ddh.product`, ADR-0027); licence gains `product` (old licences carry the literal "DH DICOM Viewer" = dhv). Live at Nexus: licence accepted, Q/R auto-load, XA run plays, no 3D buttons, DHV fine. Non-obvious: the Receiver gate reads `C:\ProgramData\DHDicomViewer\license.dhvlicense`, so removing DHV must keep it (user paused DHV removal). Next: cine controls grill. Resume from DHV `docs/CardiacWorkstation/README.md`.
