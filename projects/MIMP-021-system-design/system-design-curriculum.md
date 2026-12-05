@@ -4,7 +4,7 @@ description: "Roadmap, progress tracking, and module overview for the System Des
 metadata:
   node_type: memory
   type: project
-  modified: 2026-10-25T03:28:00.000Z
+  modified: 2026-12-05T14:55:00.000Z
 aliases: [system_design_curriculum]
 ---
 
@@ -21,8 +21,10 @@ The project repository (`D:\System_Design`) hosts a full system design learning 
 | **01. Fundamentals** | Lesson 03 | Latency vs. Throughput — Numbers Every Engineer Must Know | ✅ **Completed** | `lesson-output/03_Latency_and_Throughput_Deep_Dive.md` |
 | **01. Fundamentals** | Lesson 04 | Availability, SLA, SLO & "The Nines" | ✅ **Completed** | `lesson-output/04_Availability_SLA_SLO_Deep_Dive.md` |
 | **01. Fundamentals** | Lesson 05 | Scalability: Vertical vs Horizontal Scaling | ✅ **Completed** | `lesson-output/05_Scalability_Vertical_vs_Horizontal_Deep_Dive.md` |
-| **01. Fundamentals** | Lesson 06 | CAP Theorem & PACELC Theorem | Upcoming | Queued |
-| **02. Networking & APIs** | — | OSI Model, TCP vs UDP, HTTP/2 & HTTP/3, WebSockets, gRPC | Upcoming | Queued |
+| **01. Fundamentals** | Lesson 06 | CAP Theorem & PACELC Theorem | ✅ **Completed** | `lesson-output/06_PACELC_Theorem_Deep_Dive.md` |
+| **02. Networking & APIs** | Lesson 07 | How a Request Works — The Complete Journey | ✅ **Completed** | `lesson-output/07_How_a_Request_Works_Deep_Dive.md` |
+| **02. Networking & APIs** | Lesson 08 | How DNS Works — Distributed Hierarchy & TTL Dynamics | ✅ **Completed** | `lesson-output/08_How_DNS_Works_Deep_Dive.md` |
+| **02. Networking & APIs** | — | TCP vs UDP, HTTP/2 & HTTP/3, WebSockets, gRPC | Upcoming | Queued |
 | **03. Load Balancing** | — | L4 vs L7 Load Balancers, Consistent Hashing | Upcoming | Queued |
 | **04. Caching** | — | Cache Invalidation, Eviction (LRU/LFU), Cache Aside, Write-Through | Upcoming | Queued |
 | **05. Storage & Databases**| — | SQL vs NoSQL, Sharding, Replication, ACID vs BASE, B-Trees vs LSM Trees | Upcoming | Queued |
