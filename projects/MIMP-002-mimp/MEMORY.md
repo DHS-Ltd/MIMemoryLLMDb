@@ -6,7 +6,7 @@
 |--------------|------------------------------------|
 | Project ID   | MIMP-002                           |
 | Short name   | mimp                               |
-| Last updated | 2026-12-05                         |
+| Last updated | 2026-12-06                         |
 | Updated by   | machineA                           |
 | Status       | active                             |
 | Machines     | machineA, machineB (synced 2026-09-28) |
@@ -46,6 +46,7 @@ MIMemoryLLMDb is a Git-based project memory system that lets AI assistants (Clau
 
 One line each; full detail in [changelog.md](./changelog.md).
 
+- **2026-12-06:** **G2 grill: the GME Laptop takes Neutral Knowledge only** (run here, recorded outside the brain per the Ring-fence): a Front Door `AGENTS.md` per brain plus an unsynced Machine Note (Agent_Harness ADR-0002); phase 1 built, not judged; resume from `E:\GME-MI\PROGRESS.md`. Parked: ignore list says `GME-MI`, not `e--GME-MI`; this brain has no Front Door yet.
 - **2026-11-11:** **Nightly sync failed 11-09 + 11-10** (0 pushed, 17 failed: the 11-08 `backup.ps1` + brief edits were never committed) → committed + pushed `904d04a` at ~22:40 after both backup tests passed; the 11-11 23:00 run is the proof (unchecked). **New laptop = a GME-owned work laptop, kept outside the brain** (GME's Ring-fence: no DHS material or logins on it); its plan lives in the GME folder, not here. machineC stays the Lenovo (read-only, Q18 = A); the brief's Phase 3 "laptop day" (machineC joins + `mimp take`, ADR-0011) stays parked. Awaiting Maidul's OK: add `e--GME-MI` to `mimp-ignore.txt` + a dated amendment line in the brief (tracked files → commit right after editing).
 - **2026-11-08 (supersedes the Q19/Q20 parts of the line below):** second Image (11-08 02:00) = same 4 KB bad block, nothing new. **Q19 = A done** (OneDrive cache `-wal` deleted; clean Image unproven until an elevated run or Sun 11-15). **Q20 done + verified:** Mirrors now take OneDrive Documents/Pictures, skip the Desktop + cloud-only files. **Q22 done:** agents never save to the Desktop → `E:\Handover\` (global CLAUDE.md + AGENTS.md). ~~⚠ `tools/backup.ps1` + design brief uncommitted~~ — committed 2026-11-11 (`904d04a`), after two failed nights. Still open: Q17 Telegram, Q21 NVMe resets/replacement rule, Restore Drill Image half, data that lives only on D:/G:/H:/I:, Heartbeat Image detail shows a log path not the reason.
 
