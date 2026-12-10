@@ -4,7 +4,7 @@ description: "Roadmap, progress tracking, and module overview for the System Des
 metadata:
   node_type: memory
   type: project
-  modified: 2026-12-05T14:55:00.000Z
+  modified: 2026-12-10T15:38:00.000Z
 aliases: [system_design_curriculum]
 ---
 
@@ -24,7 +24,8 @@ The project repository (`D:\System_Design`) hosts a full system design learning 
 | **01. Fundamentals** | Lesson 06 | CAP Theorem & PACELC Theorem | ✅ **Completed** | `lesson-output/06_PACELC_Theorem_Deep_Dive.md` |
 | **02. Networking & APIs** | Lesson 07 | How a Request Works — The Complete Journey | ✅ **Completed** | `lesson-output/07_How_a_Request_Works_Deep_Dive.md` |
 | **02. Networking & APIs** | Lesson 08 | How DNS Works — Distributed Hierarchy & TTL Dynamics | ✅ **Completed** | `lesson-output/08_How_DNS_Works_Deep_Dive.md` |
-| **02. Networking & APIs** | — | TCP vs UDP, HTTP/2 & HTTP/3, WebSockets, gRPC | Upcoming | Queued |
+| **02. Networking & APIs** | Lesson 09 | TCP, UDP, and HTTP Evolution (HTTP/1.1 → HTTP/2 → HTTP/3) | ✅ **Completed** | `lesson-output/09_TCP_UDP_and_HTTP_Evolution_Deep_Dive.md` |
+| **02. Networking & APIs** | — | WebSockets, gRPC, REST, GraphQL, API Gateway | Upcoming | Queued |
 | **03. Load Balancing** | — | L4 vs L7 Load Balancers, Consistent Hashing | Upcoming | Queued |
 | **04. Caching** | — | Cache Invalidation, Eviction (LRU/LFU), Cache Aside, Write-Through | Upcoming | Queued |
 | **05. Storage & Databases**| — | SQL vs NoSQL, Sharding, Replication, ACID vs BASE, B-Trees vs LSM Trees | Upcoming | Queued |
