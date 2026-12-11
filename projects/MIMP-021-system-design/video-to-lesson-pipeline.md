@@ -4,7 +4,7 @@ description: "Standard operating procedure for transforming lecture videos into 
 metadata:
   node_type: memory
   type: reference
-  modified: 2026-10-26T16:12:00.000Z
+  modified: 2026-12-11T03:15:00.000Z
 aliases: [video_to_lesson_pipeline]
 ---
 
@@ -44,7 +44,10 @@ This document defines the repeatable procedure for turning any video lecture in 
 2. **Slide Boundary Mapping & Keyframe Extraction**: Extract clear keyframes and diagrams into `lesson-output/images/<Lesson_ID>/`.
 3. **Markdown Synthesis**: Compile full reference write-up into `lesson-output/<XX_Topic_Name>.md`.
 4. **Write the Lesson (lesson-NN-<slug>.md), no studied key: it starts as not studied yet.**
-5. **Publish to Drive (run publish_lesson.py)**: `python D:\System_Design\publish_lesson.py <NN>` copies the .md into the Drive folder's `md\` and a PDF with the slides into `pdf\`; check both files exist. Never upload videos or the images folder; never edit `review-log.md`.
+5. **Publish to Drive with Rendered PDF Equations (`publish_lesson.py`)**: Always run `python D:\System_Design\publish_lesson.py <NN>`, which copies `.md` unchanged to Drive's `md\` and renders PDFs using bundled offline KaTeX (`vendor\katex\`) so `$...$` and `$$...$$` equations render cleanly without raw `$` delimiters or mangled Markdown underscores.
+   - Escape prose currency as `\$` (e.g. `\$50,000`) and keep `$...$` free of leading/trailing internal spaces so KaTeX parses reliably.
+   - Verify both `md\NN_*.md` and `pdf\NN_*.pdf` exist in Drive, check the generated PDF (via PyMuPDF `fitz` and/or rendered page image) to confirm **zero raw LaTeX/math `$` leaks**, and say so in your reply. Run `python D:\System_Design\publish_lesson.py test` whenever modifying `publish_lesson.py`.
+   - Never upload videos or the `images` folder; never touch `reviews\` or edit `review-log.md`.
 
 ## Structure Requirements for Generated Guides
 
