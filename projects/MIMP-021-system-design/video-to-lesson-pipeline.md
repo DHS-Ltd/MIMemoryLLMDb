@@ -44,6 +44,7 @@ This document defines the repeatable procedure for turning any video lecture in 
 2. **Slide Boundary Mapping & Keyframe Extraction**: Extract clear keyframes and diagrams into `lesson-output/images/<Lesson_ID>/`.
 3. **Markdown Synthesis**: Compile full reference write-up into `lesson-output/<XX_Topic_Name>.md`.
 4. **Write the Lesson (lesson-NN-<slug>.md), no studied key: it starts as not studied yet.**
+5. **Publish to Drive (run publish_lesson.py)**: `python D:\System_Design\publish_lesson.py <NN>` copies the .md into the Drive folder's `md\` and a PDF with the slides into `pdf\`; check both files exist. Never upload videos or the images folder; never edit `review-log.md`.
 
 ## Structure Requirements for Generated Guides
 
