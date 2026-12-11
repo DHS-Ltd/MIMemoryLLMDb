@@ -6,7 +6,7 @@
 |--------------|------------------------------------|
 | Project ID   | MIMP-002                           |
 | Short name   | mimp                               |
-| Last updated | 2026-12-10                         |
+| Last updated | 2026-12-11                         |
 | Updated by   | machineA                           |
 | Status       | active                             |
 | Machines     | machineA, machineB (synced 2026-09-28) |
