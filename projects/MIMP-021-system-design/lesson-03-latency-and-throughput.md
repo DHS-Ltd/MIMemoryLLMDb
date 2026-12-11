@@ -1,6 +1,7 @@
 ---
 use_when: Diagnosing slow user-facing responses, optimizing request latency versus background batch throughput, or sizing server capacity headroom.
 write_up: D:\System_Design\lesson-output\03_Latency_and_Throughput_Deep_Dive.md
+studied: 2026-12-11
 ---
 
 # Lesson 03: Latency vs. Throughput
