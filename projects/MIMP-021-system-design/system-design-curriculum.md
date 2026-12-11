@@ -4,7 +4,7 @@ description: "Roadmap, progress tracking, and module overview for the System Des
 metadata:
   node_type: memory
   type: project
-  modified: 2026-12-11T15:10:00.000Z
+  modified: 2026-12-11T16:40:00.000Z
 aliases: [system_design_curriculum]
 ---
 
@@ -28,7 +28,8 @@ The project repository (`D:\System_Design`) hosts a full system design learning 
 | **02. Networking & APIs** | Lesson 10 | Good API Design Practices (REST, Idempotency, Pagination & Versioning) | ✅ **Completed** | `lesson-output/10_Good_API_Design_Practice_Deep_Dive.md` |
 | **02. Networking & APIs** | Lesson 11 | gRPC & GraphQL — Choosing the Right API Paradigm Beyond REST | ✅ **Completed** | `lesson-output/11_gRPC_and_GraphQL_Deep_Dive.md` |
 | **02. Networking & APIs** | Lesson 12 | WebSockets, Long Polling, and Server-Sent Events (SSE) | ✅ **Completed** | `lesson-output/12_WebSockets_Long_Polling_and_SSE_Deep_Dive.md` |
-| **02. Networking & APIs** | — | API Gateway & Rate Limiting | Upcoming | Queued |
+| **02. Networking & APIs** | Lesson 13 | API Gateway & API Versioning | ✅ **Completed** | `lesson-output/13_API_Gateway_and_Versioning_Deep_Dive.md` |
+| **02. Networking & APIs** | — | Rate Limiting Algorithms | Upcoming | Queued |
 | **03. Load Balancing** | — | L4 vs L7 Load Balancers, Consistent Hashing | Upcoming | Queued |
 | **04. Caching** | — | Cache Invalidation, Eviction (LRU/LFU), Cache Aside, Write-Through | Upcoming | Queued |
 | **05. Storage & Databases**| — | SQL vs NoSQL, Sharding, Replication, ACID vs BASE, B-Trees vs LSM Trees | Upcoming | Queued |
