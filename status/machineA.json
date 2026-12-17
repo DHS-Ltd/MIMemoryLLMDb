@@ -1,6 +1,6 @@
 {
     "machine":  "machineA",
-    "last_run":  "2026-12-16T23:01:20+06:00",
+    "last_run":  "2026-12-17T23:01:37+06:00",
     "pushed":  [
                    "image-converter",
                    "mimp",
@@ -41,15 +41,15 @@
     "backup":  {
                    "mirror-D":  {
                                     "job":  "mirror-D",
-                                    "last_run":  "2026-12-16T22:41:01+06:00",
+                                    "last_run":  "2026-12-17T22:40:40+06:00",
                                     "ok":  false,
                                     "last_ok":  "2026-12-16T17:40:32+06:00",
-                                    "detail":  "robocopy exit E:=3, user folder=11",
+                                    "detail":  "robocopy exit E:=1, user folder=11",
                                     "log":  "C:\\Users\\maidu\\.mimp-backup\\mirror-D.log"
                                 },
                    "mirror-G":  {
                                     "job":  "mirror-G",
-                                    "last_run":  "2026-12-16T00:31:38+06:00",
+                                    "last_run":  "2026-12-17T00:31:17+06:00",
                                     "ok":  false,
                                     "last_ok":  "2026-12-15T00:31:12+06:00",
                                     "detail":  "robocopy exit E:=3, user folder=11",
